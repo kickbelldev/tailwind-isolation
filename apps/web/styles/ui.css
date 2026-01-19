@@ -1,6 +1,0 @@
-/*
- * 앱에서 ui: prefix 클래스를 사용하기 위한 Tailwind 설정
- * npm으로 설치된 @design-system/tokens를 import
- */
-@import "tailwindcss" prefix(ui);
-@import "@repo/ui/tokens.css";

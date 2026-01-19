@@ -2,8 +2,7 @@
 import "@repo/ui/styles.css";
 import "@repo/pricing/styles.css";
 
-/* 앱에서 사용하는 ui:/pr: 클래스용 */
-import "../styles/ui.css";
+/* 앱에서 사용하는 pr: 클래스용 */
 import "../styles/pricing.css";
 
 import "./globals.css";

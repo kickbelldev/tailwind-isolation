@@ -5,9 +5,9 @@ import { FeatureList } from "@repo/pricing/feature-list";
 export default function Page() {
   return (
     <main className="flex flex-col items-center justify-between min-h-screen p-24">
-      {/* Design Token Demo: ui: vs pr: prefix */}
+      {/* Design Token Demo:  vs pr: prefix */}
       <section className="w-full max-w-5xl mt-16">
-        <h2 className="ui:text-2xl ui:font-semibold ui:mb-3 text-center">
+        <h2 className="text-2xl font-semibold mb-3 text-center">
           Design Token Demo
         </h2>
         <p className="text-center text-sm mb-8 opacity-70">
@@ -17,15 +17,15 @@ export default function Page() {
         {/* Token Comparison */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
           <div className="p-6 rounded-lg border border-neutral-700">
-            <h3 className="font-semibold mb-4">UI Package (ui: prefix)</h3>
-            <div className="ui:bg-primary-500 ui:text-sm ui:rounded-lg ui:px-5 ui:py-4 text-white">
-              ui:bg-primary-500 → #3b82f6 (Blue)
+            <h3 className="font-semibold mb-4">UI Package (not prefix)</h3>
+            <div className="bg-primary-500 text-sm rounded-lg px-5 py-4 text-white">
+              bg-primary-500 → #3b82f6 (Blue)
             </div>
-            <div className="ui:bg-secondary-500 ui:text-sm ui:rounded-lg ui:px-5 ui:py-4 text-white mt-2">
-              ui:bg-secondary-500 → #8b5cf6 (Purple)
+            <div className="bg-secondary-500 text-sm rounded-lg px-5 py-4 text-white mt-2">
+              bg-secondary-500 → #8b5cf6 (Purple)
             </div>
-            <div className="ui:bg-neutral-700 ui:text-sm ui:rounded-lg ui:px-5 ui:py-4 text-white mt-2">
-              ui:bg-neutral-700 → #3f3f46 (Neutral)
+            <div className="bg-neutral-700 text-sm rounded-lg px-5 py-4 text-white mt-2">
+              bg-neutral-700 → #3f3f46 (Neutral)
             </div>
           </div>
 
@@ -46,9 +46,9 @@ export default function Page() {
         {/* Mixed Usage Example */}
         <div className="p-6 rounded-lg border border-neutral-700 mb-12">
           <h3 className="font-semibold mb-4">Mixed Usage</h3>
-          <div className="ui:bg-neutral-100 pr:border pr:border-primary-500 ui:rounded-lg ui:px-5 ui:py-4">
-            <span className="ui:text-sm text-black">
-              Background: ui:bg-neutral-100 (Design System) | Border: pr:border-primary-500 (Pricing Green)
+          <div className="bg-neutral-100 pr:border pr:border-primary-500 rounded-lg px-5 py-4">
+            <span className="text-sm text-black">
+              Background: bg-neutral-100 (Design System) | Border: pr:border-primary-500 (Pricing Green)
             </span>
           </div>
         </div>

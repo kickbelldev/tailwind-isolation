@@ -4,3 +4,5 @@
  */
 @import "tailwindcss" prefix(pr);
 @import "@repo/pricing/tokens.css";
+
+@source "../node_modules/@repo/pricing/dist/*.js";
