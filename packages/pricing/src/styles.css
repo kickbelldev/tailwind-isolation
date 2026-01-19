@@ -1,0 +1,5 @@
+@import "tailwindcss" prefix(pr);
+@import "./tokens.css";
+
+/* 디자인시스템 사용 */
+@import "./ui.css";

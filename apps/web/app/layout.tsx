@@ -1,4 +1,11 @@
+/* 패키지 빌드된 CSS (컴포넌트용) */
 import "@repo/ui/styles.css";
+import "@repo/pricing/styles.css";
+
+/* 앱에서 사용하는 ui:/pr: 클래스용 */
+import "../styles/ui.css";
+import "../styles/pricing.css";
+
 import "./globals.css";
 import type { Metadata } from "next";
 import { Geist } from "next/font/google";

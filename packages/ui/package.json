@@ -5,10 +5,12 @@
     "**/*.css"
   ],
   "files": [
-    "dist"
+    "dist",
+    "src/tokens.css"
   ],
   "exports": {
     "./styles.css": "./dist/index.css",
+    "./tokens.css": "./src/tokens.css",
     "./*": "./dist/*.js"
   },
   "license": "MIT",

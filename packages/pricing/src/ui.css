@@ -1,0 +1,6 @@
+@import "tailwindcss" prefix(ui);
+
+/* 디자인시스템 사용 */
+#ui {
+  @import "@repo/ui/tokens.css";
+}
